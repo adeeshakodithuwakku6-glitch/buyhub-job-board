@@ -58,7 +58,7 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="mt-12 border-t border-gray-100 pt-8 text-center text-sm text-gray-400">
-          <p>© 2026 BuyHub Inc. All rights reserved.</p>
+          <p>© 2026 ADEESHA-THE SOFTWARE MASTER. All rights reserved.</p>
         </div>
       </div>
     </footer>
