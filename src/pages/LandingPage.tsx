@@ -166,7 +166,7 @@ const LandingPage: React.FC = () => {
           <div className="flex flex-col items-center justify-between gap-12 lg:flex-row">
             <div className="text-center lg:text-left">
               <h2 className="text-3xl font-bold text-white sm:text-4xl">Ready to take the next step?</h2>
-              <p className="mt-4 text-lg text-gray-400">Join thousands of professionals finding their dream jobs on BuyHub.</p>
+              <p className="mt-4 text-lg text-gray-400">Join thousands of professionals finding their dream jobs on BuyHub-The Job Finder.</p>
             </div>
             <div className="flex flex-col gap-4 sm:flex-row">
               <Link

@@ -12,7 +12,7 @@ const Footer: React.FC = () => {
               <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-white">
                 <Briefcase size={20} />
               </div>
-              <span className="text-xl font-bold tracking-tight text-gray-900">BuyHub</span>
+              <span className="text-xl font-bold tracking-tight text-gray-900">BuyHub-The Job Finder</span>
             </Link>
             <p className="text-sm text-gray-500 leading-relaxed">
               The world's leading job board platform for tech professionals and employers.

@@ -19,7 +19,7 @@ const Navbar: React.FC = () => {
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-white">
               <Briefcase size={20} />
             </div>
-            <span className="text-xl font-bold tracking-tight text-gray-900">BuyHub</span>
+            <span className="text-xl font-bold tracking-tight text-gray-900">BuyHub-The Job Finder</span>
           </Link>
 
           <div className="hidden md:flex items-center gap-6">
